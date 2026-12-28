@@ -1,0 +1,43 @@
+plugins {
+    id 'base'
+    id 'net.fabricmc.fabric-loom' version '1.17.17' apply false
+    id 'net.neoforged.moddev' version '2.0.150' apply false
+}
+
+subprojects {
+    apply plugin: 'java-library'
+
+    group = rootProject.maven_group
+    version = rootProject.mod_version
+
+    repositories {
+        mavenCentral()
+    }
+
+    dependencies {
+        compileOnly 'io.github.llamalad7:mixinextras-common:0.5.5'
+    }
+
+    java {
+        toolchain.languageVersion = JavaLanguageVersion.of(25)
+        withSourcesJar()
+    }
+
+    tasks.withType(JavaCompile).configureEach {
+        options.release = 25
+        options.encoding = 'UTF-8'
+    }
+
+    base.archivesName = "${rootProject.name}-${project.name}"
+
+    // Keep local icon experiments out of both runtime and sources JARs.
+    def localIcons = rootProject.file('common/src/main/resources/assets/wayward_realms_enchanting/textures/enchantment').toPath()
+    sourceSets.main.resources {
+        srcDir rootProject.file('common/src/main/runes')
+        exclude { entry -> entry.file.toPath().startsWith(localIcons) }
+    }
+}
+
+tasks.named('build') {
+    dependsOn ':common:build', ':fabric:build', ':neoforge:build'
+}

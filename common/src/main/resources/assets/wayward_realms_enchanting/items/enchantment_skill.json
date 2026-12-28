@@ -1,0 +1,700 @@
+{
+  "model": {
+    "type": "minecraft:select",
+    "property": "wayward_realms_enchanting:skill_enchantment",
+    "cases": [
+      {
+        "when": "minecraft:aqua_affinity",
+        "model": {
+          "type": "minecraft:composite",
+          "models": [
+            {
+              "type": "minecraft:model",
+              "model": "wayward_realms_enchanting:item/enchantment_skill"
+            },
+            {
+              "type": "minecraft:model",
+              "model": "wayward_realms_enchanting:item/enchantment_skill/aqua_affinity"
+            }
+          ]
+        }
+      },
+      {
+        "when": "minecraft:bane_of_arthropods",
+        "model": {
+          "type": "minecraft:composite",
+          "models": [
+            {
+              "type": "minecraft:model",
+              "model": "wayward_realms_enchanting:item/enchantment_skill"
+            },
+            {
+              "type": "minecraft:model",
+              "model": "wayward_realms_enchanting:item/enchantment_skill/bane_of_arthropods"
+            }
+          ]
+        }
+      },
+      {
+        "when": "minecraft:binding_curse",
+        "model": {
+          "type": "minecraft:composite",
+          "models": [
+            {
+              "type": "minecraft:model",
+              "model": "wayward_realms_enchanting:item/enchantment_skill"
+            },
+            {
+              "type": "minecraft:model",
+              "model": "wayward_realms_enchanting:item/enchantment_skill/binding_curse"
+            }
+          ]
+        }
+      },
+      {
+        "when": "minecraft:blast_protection",
+        "model": {
+          "type": "minecraft:composite",
+          "models": [
+            {
+              "type": "minecraft:model",
+              "model": "wayward_realms_enchanting:item/enchantment_skill"
+            },
+            {
+              "type": "minecraft:model",
+              "model": "wayward_realms_enchanting:item/enchantment_skill/blast_protection"
+            }
+          ]
+        }
+      },
+      {
+        "when": "minecraft:breach",
+        "model": {
+          "type": "minecraft:composite",
+          "models": [
+            {
+              "type": "minecraft:model",
+              "model": "wayward_realms_enchanting:item/enchantment_skill"
+            },
+            {
+              "type": "minecraft:model",
+              "model": "wayward_realms_enchanting:item/enchantment_skill/breach"
+            }
+          ]
+        }
+      },
+      {
+        "when": "minecraft:channeling",
+        "model": {
+          "type": "minecraft:composite",
+          "models": [
+            {
+              "type": "minecraft:model",
+              "model": "wayward_realms_enchanting:item/enchantment_skill"
+            },
+            {
+              "type": "minecraft:model",
+              "model": "wayward_realms_enchanting:item/enchantment_skill/channeling"
+            }
+          ]
+        }
+      },
+      {
+        "when": "minecraft:density",
+        "model": {
+          "type": "minecraft:composite",
+          "models": [
+            {
+              "type": "minecraft:model",
+              "model": "wayward_realms_enchanting:item/enchantment_skill"
+            },
+            {
+              "type": "minecraft:model",
+              "model": "wayward_realms_enchanting:item/enchantment_skill/density"
+            }
+          ]
+        }
+      },
+      {
+        "when": "minecraft:depth_strider",
+        "model": {
+          "type": "minecraft:composite",
+          "models": [
+            {
+              "type": "minecraft:model",
+              "model": "wayward_realms_enchanting:item/enchantment_skill"
+            },
+            {
+              "type": "minecraft:model",
+              "model": "wayward_realms_enchanting:item/enchantment_skill/depth_strider"
+            }
+          ]
+        }
+      },
+      {
+        "when": "minecraft:efficiency",
+        "model": {
+          "type": "minecraft:composite",
+          "models": [
+            {
+              "type": "minecraft:model",
+              "model": "wayward_realms_enchanting:item/enchantment_skill"
+            },
+            {
+              "type": "minecraft:model",
+              "model": "wayward_realms_enchanting:item/enchantment_skill/efficiency"
+            }
+          ]
+        }
+      },
+      {
+        "when": "minecraft:feather_falling",
+        "model": {
+          "type": "minecraft:composite",
+          "models": [
+            {
+              "type": "minecraft:model",
+              "model": "wayward_realms_enchanting:item/enchantment_skill"
+            },
+            {
+              "type": "minecraft:model",
+              "model": "wayward_realms_enchanting:item/enchantment_skill/feather_falling"
+            }
+          ]
+        }
+      },
+      {
+        "when": "minecraft:fire_aspect",
+        "model": {
+          "type": "minecraft:composite",
+          "models": [
+            {
+              "type": "minecraft:model",
+              "model": "wayward_realms_enchanting:item/enchantment_skill"
+            },
+            {
+              "type": "minecraft:model",
+              "model": "wayward_realms_enchanting:item/enchantment_skill/fire_aspect"
+            }
+          ]
+        }
+      },
+      {
+        "when": "minecraft:fire_protection",
+        "model": {
+          "type": "minecraft:composite",
+          "models": [
+            {
+              "type": "minecraft:model",
+              "model": "wayward_realms_enchanting:item/enchantment_skill"
+            },
+            {
+              "type": "minecraft:model",
+              "model": "wayward_realms_enchanting:item/enchantment_skill/fire_protection"
+            }
+          ]
+        }
+      },
+      {
+        "when": "minecraft:flame",
+        "model": {
+          "type": "minecraft:composite",
+          "models": [
+            {
+              "type": "minecraft:model",
+              "model": "wayward_realms_enchanting:item/enchantment_skill"
+            },
+            {
+              "type": "minecraft:model",
+              "model": "wayward_realms_enchanting:item/enchantment_skill/flame"
+            }
+          ]
+        }
+      },
+      {
+        "when": "minecraft:fortune",
+        "model": {
+          "type": "minecraft:composite",
+          "models": [
+            {
+              "type": "minecraft:model",
+              "model": "wayward_realms_enchanting:item/enchantment_skill"
+            },
+            {
+              "type": "minecraft:model",
+              "model": "wayward_realms_enchanting:item/enchantment_skill/fortune"
+            }
+          ]
+        }
+      },
+      {
+        "when": "minecraft:frost_walker",
+        "model": {
+          "type": "minecraft:composite",
+          "models": [
+            {
+              "type": "minecraft:model",
+              "model": "wayward_realms_enchanting:item/enchantment_skill"
+            },
+            {
+              "type": "minecraft:model",
+              "model": "wayward_realms_enchanting:item/enchantment_skill/frost_walker"
+            }
+          ]
+        }
+      },
+      {
+        "when": "minecraft:impaling",
+        "model": {
+          "type": "minecraft:composite",
+          "models": [
+            {
+              "type": "minecraft:model",
+              "model": "wayward_realms_enchanting:item/enchantment_skill"
+            },
+            {
+              "type": "minecraft:model",
+              "model": "wayward_realms_enchanting:item/enchantment_skill/impaling"
+            }
+          ]
+        }
+      },
+      {
+        "when": "minecraft:infinity",
+        "model": {
+          "type": "minecraft:composite",
+          "models": [
+            {
+              "type": "minecraft:model",
+              "model": "wayward_realms_enchanting:item/enchantment_skill"
+            },
+            {
+              "type": "minecraft:model",
+              "model": "wayward_realms_enchanting:item/enchantment_skill/infinity"
+            }
+          ]
+        }
+      },
+      {
+        "when": "minecraft:knockback",
+        "model": {
+          "type": "minecraft:composite",
+          "models": [
+            {
+              "type": "minecraft:model",
+              "model": "wayward_realms_enchanting:item/enchantment_skill"
+            },
+            {
+              "type": "minecraft:model",
+              "model": "wayward_realms_enchanting:item/enchantment_skill/knockback"
+            }
+          ]
+        }
+      },
+      {
+        "when": "minecraft:looting",
+        "model": {
+          "type": "minecraft:composite",
+          "models": [
+            {
+              "type": "minecraft:model",
+              "model": "wayward_realms_enchanting:item/enchantment_skill"
+            },
+            {
+              "type": "minecraft:model",
+              "model": "wayward_realms_enchanting:item/enchantment_skill/looting"
+            }
+          ]
+        }
+      },
+      {
+        "when": "minecraft:loyalty",
+        "model": {
+          "type": "minecraft:composite",
+          "models": [
+            {
+              "type": "minecraft:model",
+              "model": "wayward_realms_enchanting:item/enchantment_skill"
+            },
+            {
+              "type": "minecraft:model",
+              "model": "wayward_realms_enchanting:item/enchantment_skill/loyalty"
+            }
+          ]
+        }
+      },
+      {
+        "when": "minecraft:luck_of_the_sea",
+        "model": {
+          "type": "minecraft:composite",
+          "models": [
+            {
+              "type": "minecraft:model",
+              "model": "wayward_realms_enchanting:item/enchantment_skill"
+            },
+            {
+              "type": "minecraft:model",
+              "model": "wayward_realms_enchanting:item/enchantment_skill/luck_of_the_sea"
+            }
+          ]
+        }
+      },
+      {
+        "when": "minecraft:lunge",
+        "model": {
+          "type": "minecraft:composite",
+          "models": [
+            {
+              "type": "minecraft:model",
+              "model": "wayward_realms_enchanting:item/enchantment_skill"
+            },
+            {
+              "type": "minecraft:model",
+              "model": "wayward_realms_enchanting:item/enchantment_skill/lunge"
+            }
+          ]
+        }
+      },
+      {
+        "when": "minecraft:lure",
+        "model": {
+          "type": "minecraft:composite",
+          "models": [
+            {
+              "type": "minecraft:model",
+              "model": "wayward_realms_enchanting:item/enchantment_skill"
+            },
+            {
+              "type": "minecraft:model",
+              "model": "wayward_realms_enchanting:item/enchantment_skill/lure"
+            }
+          ]
+        }
+      },
+      {
+        "when": "minecraft:mending",
+        "model": {
+          "type": "minecraft:composite",
+          "models": [
+            {
+              "type": "minecraft:model",
+              "model": "wayward_realms_enchanting:item/enchantment_skill"
+            },
+            {
+              "type": "minecraft:model",
+              "model": "wayward_realms_enchanting:item/enchantment_skill/mending"
+            }
+          ]
+        }
+      },
+      {
+        "when": "minecraft:multishot",
+        "model": {
+          "type": "minecraft:composite",
+          "models": [
+            {
+              "type": "minecraft:model",
+              "model": "wayward_realms_enchanting:item/enchantment_skill"
+            },
+            {
+              "type": "minecraft:model",
+              "model": "wayward_realms_enchanting:item/enchantment_skill/multishot"
+            }
+          ]
+        }
+      },
+      {
+        "when": "minecraft:piercing",
+        "model": {
+          "type": "minecraft:composite",
+          "models": [
+            {
+              "type": "minecraft:model",
+              "model": "wayward_realms_enchanting:item/enchantment_skill"
+            },
+            {
+              "type": "minecraft:model",
+              "model": "wayward_realms_enchanting:item/enchantment_skill/piercing"
+            }
+          ]
+        }
+      },
+      {
+        "when": "minecraft:power",
+        "model": {
+          "type": "minecraft:composite",
+          "models": [
+            {
+              "type": "minecraft:model",
+              "model": "wayward_realms_enchanting:item/enchantment_skill"
+            },
+            {
+              "type": "minecraft:model",
+              "model": "wayward_realms_enchanting:item/enchantment_skill/power"
+            }
+          ]
+        }
+      },
+      {
+        "when": "minecraft:projectile_protection",
+        "model": {
+          "type": "minecraft:composite",
+          "models": [
+            {
+              "type": "minecraft:model",
+              "model": "wayward_realms_enchanting:item/enchantment_skill"
+            },
+            {
+              "type": "minecraft:model",
+              "model": "wayward_realms_enchanting:item/enchantment_skill/projectile_protection"
+            }
+          ]
+        }
+      },
+      {
+        "when": "minecraft:protection",
+        "model": {
+          "type": "minecraft:composite",
+          "models": [
+            {
+              "type": "minecraft:model",
+              "model": "wayward_realms_enchanting:item/enchantment_skill"
+            },
+            {
+              "type": "minecraft:model",
+              "model": "wayward_realms_enchanting:item/enchantment_skill/protection"
+            }
+          ]
+        }
+      },
+      {
+        "when": "minecraft:punch",
+        "model": {
+          "type": "minecraft:composite",
+          "models": [
+            {
+              "type": "minecraft:model",
+              "model": "wayward_realms_enchanting:item/enchantment_skill"
+            },
+            {
+              "type": "minecraft:model",
+              "model": "wayward_realms_enchanting:item/enchantment_skill/punch"
+            }
+          ]
+        }
+      },
+      {
+        "when": "minecraft:quick_charge",
+        "model": {
+          "type": "minecraft:composite",
+          "models": [
+            {
+              "type": "minecraft:model",
+              "model": "wayward_realms_enchanting:item/enchantment_skill"
+            },
+            {
+              "type": "minecraft:model",
+              "model": "wayward_realms_enchanting:item/enchantment_skill/quick_charge"
+            }
+          ]
+        }
+      },
+      {
+        "when": "minecraft:respiration",
+        "model": {
+          "type": "minecraft:composite",
+          "models": [
+            {
+              "type": "minecraft:model",
+              "model": "wayward_realms_enchanting:item/enchantment_skill"
+            },
+            {
+              "type": "minecraft:model",
+              "model": "wayward_realms_enchanting:item/enchantment_skill/respiration"
+            }
+          ]
+        }
+      },
+      {
+        "when": "minecraft:riptide",
+        "model": {
+          "type": "minecraft:composite",
+          "models": [
+            {
+              "type": "minecraft:model",
+              "model": "wayward_realms_enchanting:item/enchantment_skill"
+            },
+            {
+              "type": "minecraft:model",
+              "model": "wayward_realms_enchanting:item/enchantment_skill/riptide"
+            }
+          ]
+        }
+      },
+      {
+        "when": "minecraft:sharpness",
+        "model": {
+          "type": "minecraft:composite",
+          "models": [
+            {
+              "type": "minecraft:model",
+              "model": "wayward_realms_enchanting:item/enchantment_skill"
+            },
+            {
+              "type": "minecraft:model",
+              "model": "wayward_realms_enchanting:item/enchantment_skill/sharpness"
+            }
+          ]
+        }
+      },
+      {
+        "when": "minecraft:silk_touch",
+        "model": {
+          "type": "minecraft:composite",
+          "models": [
+            {
+              "type": "minecraft:model",
+              "model": "wayward_realms_enchanting:item/enchantment_skill"
+            },
+            {
+              "type": "minecraft:model",
+              "model": "wayward_realms_enchanting:item/enchantment_skill/silk_touch"
+            }
+          ]
+        }
+      },
+      {
+        "when": "minecraft:smite",
+        "model": {
+          "type": "minecraft:composite",
+          "models": [
+            {
+              "type": "minecraft:model",
+              "model": "wayward_realms_enchanting:item/enchantment_skill"
+            },
+            {
+              "type": "minecraft:model",
+              "model": "wayward_realms_enchanting:item/enchantment_skill/smite"
+            }
+          ]
+        }
+      },
+      {
+        "when": "minecraft:soul_speed",
+        "model": {
+          "type": "minecraft:composite",
+          "models": [
+            {
+              "type": "minecraft:model",
+              "model": "wayward_realms_enchanting:item/enchantment_skill"
+            },
+            {
+              "type": "minecraft:model",
+              "model": "wayward_realms_enchanting:item/enchantment_skill/soul_speed"
+            }
+          ]
+        }
+      },
+      {
+        "when": "minecraft:sweeping_edge",
+        "model": {
+          "type": "minecraft:composite",
+          "models": [
+            {
+              "type": "minecraft:model",
+              "model": "wayward_realms_enchanting:item/enchantment_skill"
+            },
+            {
+              "type": "minecraft:model",
+              "model": "wayward_realms_enchanting:item/enchantment_skill/sweeping_edge"
+            }
+          ]
+        }
+      },
+      {
+        "when": "minecraft:swift_sneak",
+        "model": {
+          "type": "minecraft:composite",
+          "models": [
+            {
+              "type": "minecraft:model",
+              "model": "wayward_realms_enchanting:item/enchantment_skill"
+            },
+            {
+              "type": "minecraft:model",
+              "model": "wayward_realms_enchanting:item/enchantment_skill/swift_sneak"
+            }
+          ]
+        }
+      },
+      {
+        "when": "minecraft:thorns",
+        "model": {
+          "type": "minecraft:composite",
+          "models": [
+            {
+              "type": "minecraft:model",
+              "model": "wayward_realms_enchanting:item/enchantment_skill"
+            },
+            {
+              "type": "minecraft:model",
+              "model": "wayward_realms_enchanting:item/enchantment_skill/thorns"
+            }
+          ]
+        }
+      },
+      {
+        "when": "minecraft:unbreaking",
+        "model": {
+          "type": "minecraft:composite",
+          "models": [
+            {
+              "type": "minecraft:model",
+              "model": "wayward_realms_enchanting:item/enchantment_skill"
+            },
+            {
+              "type": "minecraft:model",
+              "model": "wayward_realms_enchanting:item/enchantment_skill/unbreaking"
+            }
+          ]
+        }
+      },
+      {
+        "when": "minecraft:vanishing_curse",
+        "model": {
+          "type": "minecraft:composite",
+          "models": [
+            {
+              "type": "minecraft:model",
+              "model": "wayward_realms_enchanting:item/enchantment_skill"
+            },
+            {
+              "type": "minecraft:model",
+              "model": "wayward_realms_enchanting:item/enchantment_skill/vanishing_curse"
+            }
+          ]
+        }
+      },
+      {
+        "when": "minecraft:wind_burst",
+        "model": {
+          "type": "minecraft:composite",
+          "models": [
+            {
+              "type": "minecraft:model",
+              "model": "wayward_realms_enchanting:item/enchantment_skill"
+            },
+            {
+              "type": "minecraft:model",
+              "model": "wayward_realms_enchanting:item/enchantment_skill/wind_burst"
+            }
+          ]
+        }
+      }
+    ],
+    "fallback": {
+      "type": "minecraft:model",
+      "model": "wayward_realms_enchanting:item/enchantment_skill"
+    }
+  }
+}

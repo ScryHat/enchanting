@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "package": "dev.waywardrealms.enchanting.fabric.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "client": ["SelectItemModelPropertiesAccessor"],
+  "injectors": {"defaultRequire": 1}
+}

@@ -1,0 +1,7 @@
+{
+  "parent": "wayward_realms_enchanting:item/enchantment_skill_overlay",
+  "textures": {
+    "icon": "wayward_realms_enchanting:enchantment/vanishing_curse",
+    "particle": "wayward_realms_enchanting:item/enchantment_skill"
+  }
+}

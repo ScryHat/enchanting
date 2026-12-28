@@ -1,0 +1,26 @@
+modLoader="javafml"
+loaderVersion="[1,)"
+license="All Rights Reserved"
+
+[[mixins]]
+config="wayward_realms_enchanting.mixins.json"
+
+[[mods]]
+modId="wayward_realms_enchanting"
+version="${version}"
+displayName="Wayward Realms Enchanting"
+description='''Independent enchanting-table progression for Wayward Realms.'''
+
+[[dependencies.wayward_realms_enchanting]]
+modId="neoforge"
+type="required"
+versionRange="[26.2.0.95,26.3)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.wayward_realms_enchanting]]
+modId="minecraft"
+type="required"
+versionRange="[26.2,26.3)"
+ordering="NONE"
+side="BOTH"

@@ -1,0 +1,7 @@
+{
+  "parent": "wayward_realms_enchanting:item/enchantment_skill_overlay_efficiency",
+  "textures": {
+    "icon": "wayward_realms_enchanting:enchantment/efficiency",
+    "particle": "wayward_realms_enchanting:item/enchantment_skill"
+  }
+}
