@@ -14,6 +14,20 @@ the shared code and build both loaders. Install the non-sources JAR from
 Use Fabric Loader 0.19.3 or later with Fabric API, or NeoForge 26.2.0.95
 or later in the 26.2 series.
 
+## Release policy
+
+Enchanting is **unreleased**. Non-main branch pushes, tags and pull requests run
+read-only checks. Pushes to `main` run the same Java 25 Gradle build and
+shared tests for Fabric and NeoForge before calling ScryHat's shared publisher.
+
+Merge the shared catalog changes first. Only a root `release.json` declares
+release intent. For an approved release, update `mod_version` in
+`gradle.properties` and add the manifest with exactly three fields:
+`version`, `channel` and a plain-text `changelog`. Use `x.y.z` for `stable`
+or `x.y.z-beta.N` for `beta`. The version must match both built JAR descriptors
+exactly; the publisher does not inject it. Without a manifest, a version
+change alone does not publish a release or update the catalog.
+
 ## Data and resource packs
 
 The mod ID is `wayward_realms_enchanting`. Equipment uses `enchantment_capacity`
